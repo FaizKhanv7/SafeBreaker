@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>KeyBeat - Typing rhythm game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>KeyBeat</h1>
+    <div id="game">
+      <div id="hit-line"></div>
+      <hr id="aim-line">
+      <div id="score">Score: 0</div>
+      <div id="lives">Lives: 5</div>
+      <div id="combo-display"></div>
+      <div id="word-panel">
+        <div id="word-label">Current Word</div>
+        <div id="word-display"></div>
+      </div>
+      <div id="end-overlay">
+        <div id="end-text"></div>
+        <div id="end-score"></div>
+        <button id="restart-btn">Play Again</button>
+      </div>
+      <div id="start-screen">
+        <div id="start-content">
+          <div id="start-game-title">KeyBeat</div>
+          <div id="start-highscore"></div>
+          <div class="option-group">
+            <div class="option-label">Song</div>
+            <div class="btn-row" id="song-btns">
+              <button class="opt-btn active" data-song="rickroll">Never Gonna Give You Up</button>
+              <button class="opt-btn" data-song="queen">We Will Rock You</button>
+              <button class="opt-btn" data-song="allstar">All Star</button>
+            </div>
+          </div>
+          <div class="option-group">
+            <div class="option-label">Difficulty</div>
+            <div class="btn-row" id="diff-btns">
+              <button class="opt-btn" data-speed="2">Easy</button>
+              <button class="opt-btn active" data-speed="3">Normal</button>
+              <button class="opt-btn" data-speed="5">Hard</button>
+            </div>
+          </div>
+          <div id="start-instructions">Type the falling letters as they enter the hit zone</div>
+          <button id="play-btn">Play</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
