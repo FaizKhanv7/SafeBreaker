@@ -1,54 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <title>KeyBeat - Typing rhythm game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeBreaker</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.png">
 </head>
-
 <body>
-    <h1>KeyBeat</h1>
-    <div id="game">
-      <div id="hit-line"></div>
-      <hr id="aim-line">
-      <div id="score">Score: 0</div>
-      <div id="lives">Lives: 5</div>
-      <div id="combo-display"></div>
-      <div id="word-panel">
-        <div id="word-label">Current Word</div>
-        <div id="word-display"></div>
-      </div>
-      <div id="end-overlay">
-        <div id="end-text"></div>
-        <div id="end-score"></div>
-        <button id="restart-btn">Play Again</button>
-      </div>
-      <div id="start-screen">
-        <div id="start-content">
-          <div id="start-game-title">KeyBeat</div>
-          <div id="start-highscore"></div>
-          <div class="option-group">
-            <div class="option-label">Song</div>
-            <div class="btn-row" id="song-btns">
-              <button class="opt-btn active" data-song="rickroll">Never Gonna Give You Up</button>
-              <button class="opt-btn" data-song="queen">We Will Rock You</button>
-              <button class="opt-btn" data-song="allstar">All Star</button>
-            </div>
-          </div>
-          <div class="option-group">
-            <div class="option-label">Difficulty</div>
-            <div class="btn-row" id="diff-btns">
-              <button class="opt-btn" data-speed="2">Easy</button>
-              <button class="opt-btn active" data-speed="3">Normal</button>
-              <button class="opt-btn" data-speed="5">Hard</button>
-            </div>
-          </div>
-          <div id="start-instructions">Type the falling letters as they enter the hit zone</div>
-          <button id="play-btn">Play</button>
-        </div>
-      </div>
+  <!-- Wraps in a div so we can simulate screen shake -->
+  <div id="screen-wrapper">
+    <h1>SafeBreaker</h1>
+
+    <div id="highscore">
+        <span>Highscore: <span id="highscore-display">0</span></span>
     </div>
+
+    <div id="stats">
+        <span>Level: <span id="level-display">1</span></span>
+        <span>Coins: <span id="coins-display">0</span></span>
+        <span>Lives: <span id="lives-display">3</span></span>
+    </div>
+
+    <div id="message"></div>
+
+    <div id="safe-dial">
+        <div id="target-coin"></div>
+        <div id="pointer"></div>
+        <div id="center-knob"></div>
+    </div>
+
+    <div id="tip">
+        <h1>Press SPACE</h1>
+    </div>
+
     <script src="script.js"></script>
+  </div>
 </body>
 </html>
